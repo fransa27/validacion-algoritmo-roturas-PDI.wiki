@@ -1,0 +1,1 @@
+Pagina para anotar informacion sobre: Algoritmos para detectar elementos que no son de interes
