@@ -1,1 +1,1 @@
-.
+-Mejora de detección de roturas: Se cambio la condición de comparar el tamaño del candidato con su vecino de mayor área por el promedio del área de todos los vecinos. Además, se ajustaron parámetros para conseguir una mejor elección entre los candidatos a roturas.
