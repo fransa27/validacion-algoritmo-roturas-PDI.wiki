@@ -1,3 +1,3 @@
 En el módulo de "Detección de daño en la malla" para el hito 1, se tomó la decisión de orientar el proyecto a un problema de redes neuronales, ya que en la investigación realizada a través de pappers se daba a entender que era posible su implementación. Sin embargo, el caso al que se enfrenta la detección de daños implica una base de datos muy grande para todas las posibilidades y hace no factible la integración al proyecto.
 
-* Mejora de detección de roturas: Se cambio la condición de comparar el tamaño del candidato con su vecino de mayor área por el promedio del área de todos los vecinos. Además, se ajustaron parámetros para conseguir una mejor elección entre los candidatos a roturas.
+* Mejora de detección de roturas: Se cambió la condición de comparar el tamaño del candidato con su vecino de mayor área por el promedio del área de todos los vecinos. Además, se ajustaron parámetros para conseguir una mejor elección entre los candidatos a roturas.
