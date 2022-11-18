@@ -1,1 +1,1 @@
-.
+En este modulo se espera implementar el mejoramiento del existente en el proyecto de los memoristas. Revisando el caso en el que la exposición de luz es mayor y el reconocimiento de la malla es complejo, por lo que dificulta la detección de los agujeros.
