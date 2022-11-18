@@ -1,0 +1,3 @@
+En cuanto a la identificación de agujeros, este módulo es utilizado para obtener todos los agujeros que correspondan en la imagen luego de haber pasado por el módulo de segmentación, en donde los agujeros que tengan parte de sus limites en el borde de la imagen no serán considerados porque tienen que estar completamente en la imagen para el análisis de distancia en los próximos módulos.
+
+En cuanto al código ...
