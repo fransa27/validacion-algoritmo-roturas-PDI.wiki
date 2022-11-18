@@ -1,1 +1,1 @@
-.
+Se estudia el código evaluation.py donde se definen distintas funciones, principalmente una que obtiene la distancia euclidiana entre dos puntos la cual es llamada para calcular la distancia entre los cuadrados del nodo 
