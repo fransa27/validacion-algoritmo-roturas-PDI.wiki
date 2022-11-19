@@ -4,4 +4,5 @@ El código existente realiza la segmentación binaria mediante adaptiveThreshold
 
 Los parametros que nos interesan de adaptiveThreshold son:
 > adaptiveMethod, el cual define el metodo a relacionar el pixel con el area aledaña para calcular el threshold (MEAN or GAUSIAN)
+
 > blockSize, cantidad de pixeles para calcular el threshold
