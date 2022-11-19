@@ -14,4 +14,4 @@ El código a continuación es para video:
 ![image](https://user-images.githubusercontent.com/102994536/202783332-30fc0ddf-70de-4fcc-898f-fd0a1759a6cf.png)
 
 La importancia de realizar esto es poder descartar toda la información no necesaria para luego poder hacer un mejor análisis y ejecución del código, ya que analizar agujeros incompletos puede ser una tarea mas difícil, ya que en esos casos no se obtiene el área completa de cada agujero. Intentar calcular o predecir el área de un agujero con menos de 4 vértices puede ser una tarea complicada, por lo que no se intenta complejizar mas el código de lo que ya está.
-Esta parte del código seguirá en constante análisis a medida que se siga trabajando en el proyecto para ver nuevas posibilidades, por ahora se mantendrá de la misma forma y según lo conversado con Julio Labra se mantendrá el foco en la mejora de la segmentación.
+Esta parte del código seguirá en constante análisis a medida que se siga trabajando en el proyecto para ver nuevas posibilidades, por ahora se mantendrá de la misma forma y según lo conversado con Julio Labra se mantendrá el foco en la mejora de la segmentación y detección de roturas.
