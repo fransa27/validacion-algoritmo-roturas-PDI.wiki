@@ -1,3 +1,5 @@
 Se estudia el código evaluation.py donde se definen distintas funciones, principalmente una que obtiene la distancia euclidiana entre dos puntos la cual es llamada para calcular la distancia entre los cuadrados de la red.
 La función mas importante es la de IoU, la cual calcula la intersección de la unión de la zona a estudiar por medio de rectángulos, además en ella se realizan operaciones xor y and en las mascaras y se cargan al resultado.
 En la función mainEvaluate se tiene que se crearan directorios para guardar los resultados de la función IoU, además en ella se realizan capturas de frame del video los cuales son procesados por medio de las mascaras, luego se evalúa el resultado y se procede a detectar la distancia de los cuadrados de la malla. Finalmente se escribe en un archivo los resultados y se muestra por pantalla el tiempo de duración de análisis del programa.
+
+Para un mayor análisis se correrá el código y se tendrá en estudio alguna alternativa para calcular si existe agujero o no dentro de la malla.
