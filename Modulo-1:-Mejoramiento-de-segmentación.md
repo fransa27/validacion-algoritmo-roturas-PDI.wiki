@@ -24,3 +24,5 @@ GAUSIAN blockSize = 75
 
 GAUSIAN blockSize = 201
 ![image](https://user-images.githubusercontent.com/81101883/202827701-1fea03e0-9f68-4b69-94a5-adeed5fce655.png)
+
+Como es posible notar, a diferentes combinaciones la segmentación varia, segmentando en ciertos casos el agujero y el otros creando agujeros que no existen. Esto nos hace pensar que se puedan manipular estos parámetros para optimizar la segmentación según el nivel de luz y variación de colores en la imágenes a analizar.
