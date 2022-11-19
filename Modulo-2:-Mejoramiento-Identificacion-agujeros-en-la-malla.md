@@ -5,7 +5,7 @@ En cuanto al código, luego de haberse aplicado el de segmentación, se aplica e
 ![image](https://user-images.githubusercontent.com/102994536/202779173-2bf9620d-39a7-456d-ab7c-ead5d80dc180.png)
 ![image](https://user-images.githubusercontent.com/102994536/202779227-31f1bdd7-be37-49be-91dc-51af0947770b.png)
 
-Luego se calcula la media y desviación estándar de los agujeros encontrados, esta sección es super importante debido a que se necesitan estos datos para el módulo 3 de selección de candidatos. En esta parte se puede obtener mas o menos cual será el área estándar o el área que tienen la mayoría de los agujeros, con esta información se procede a realizar el módulo 3. El código es el siguiente para una imagen: 
+Luego se calcula la media y desviación estándar de los agujeros encontrados, esta sección es super importante debido a que se necesitan estos datos para el módulo 3 de selección de candidatos. En esta parte se puede obtener mas o menos cual será el área estándar o el área que tienen la mayoría de los agujeros, con esta información se procede a realizar el módulo 3. El código aparece en la siguiente imagen: 
 
 ![image](https://user-images.githubusercontent.com/102994536/202782758-c477fd02-f876-4bc2-bc1c-840ba7c20c45.png)
 
