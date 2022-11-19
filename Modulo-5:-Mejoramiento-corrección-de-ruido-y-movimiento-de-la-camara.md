@@ -1,3 +1,5 @@
+Codigo utilizado para el modulo [aqui](https://github.com/fransa27/validacion-algoritmo-roturas-PDI/tree/Modulo_5):
+
 Lo reducción de ruido se pudo mejorar cambiando el tipo de operación morfológica de Cierre con un elemento estructurante elipse 5x5 y 2 iteraciones la cual fue cambiada a una operación de apertura que con elemento estructurante rectángulo 3x3 con 1 iteración. 
 
 Luego se con el fin de mejorar la detección de roturas se agrego una dilatación a este elemento cruz 5x5 2 iteraciones y una erosión de rectángulo 3x3 con 1 iteración.
