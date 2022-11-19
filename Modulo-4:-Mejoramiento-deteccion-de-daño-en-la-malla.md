@@ -11,4 +11,4 @@ Después de la mejora.
 ![Detection2](https://user-images.githubusercontent.com/115955135/202821598-518f996e-691f-4d47-b1e6-0015b4569d6a.png)
 
 
-Repositorio codigo: https://github.com/fransa27/validacion-algoritmo-roturas-PDI/tree/Modulo_4
+Repositorio código: https://github.com/fransa27/validacion-algoritmo-roturas-PDI/tree/Modulo_4
