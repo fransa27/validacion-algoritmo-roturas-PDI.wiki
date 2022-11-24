@@ -7,7 +7,7 @@ Luego se con el fin de mejorar la detección de roturas se agrego una dilatació
 
 ![image](https://user-images.githubusercontent.com/67871398/202826800-60b4af48-4a7d-4c53-a741-8ec2eab31027.png)
 
-# Usando un video de prueba se denota que se detecta mallas en 19 casos los cuales 8 son roturas efectivas:
+# Usando un video de prueba se denota que se detecta roturas de mallas en 19 casos los cuales 8 son roturas efectivas:
 
 **NO**
 
