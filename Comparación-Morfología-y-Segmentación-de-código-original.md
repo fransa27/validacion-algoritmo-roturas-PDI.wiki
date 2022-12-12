@@ -17,7 +17,15 @@ Como se puede notar en la imagen de arriba, el threshold con el método OTSU no 
 Ahora se prueba otro método de adaptiveThreshold, el cual utiliza cv2.ADAPTIVE_THRESH_MEAN y cv2.THRESH_BINARY_INV, el ADAPTIVE_THRESH_MEAN_C nos indica que se esta suando una media aritmetica del pixel vecino local para utilizar el threshold y cv2.THRESH_BINARY_INV indica que cada valor de pixel que se pase el threshold test va a tener una salida de 0 y sino tendrá un valor de 255. En la siguiente imagen podemos observar que este último método se queda atrás con respecto a los otros. En la imagen siguiente se observa el resultado:
 ![image](https://user-images.githubusercontent.com/102994536/207054253-2b265ab4-35e9-46dd-9bdd-31e0e1fe89f6.png)
 
-Ahora si bien el último método no está haciendo el proceso de la manera que se quiere, pero hay dos parámetros dos importantes que son los dos últimos de la función, el quinto parametro es el tamaño del pixel vecino, por lo que si se le da un valor de 21 por ejemplo, significa que se evaluara la intensidad de la escala de grises de cada sub region de 21x21 en la imagen para obtener el threshold. El ultimo argumento es una constante la que ayuda a afinar/mejorar el umbral, por lo que habran momentos en los que el valor de la media no sería suficiente para discriminar entre el background y el foreground, por lo que añadiendo esta constante puede mejorar los resultados del threshold.
+Ahora si bien el último método no está haciendo el proceso de la manera que se quiere, pero hay dos parámetros dos importantes que son los dos últimos de la función, el quinto parametro es el tamaño del pixel vecino, por lo que si se le da un valor de 21 por ejemplo, significa que se evaluara la intensidad de la escala de grises de cada sub region de 21x21 en la imagen para obtener el threshold. El ultimo argumento es una constante la que ayuda a afinar/mejorar el umbral, por lo que habran momentos en los que el valor de la media no sería suficiente para discriminar entre el background y el foreground, por lo que añadiendo esta constante puede mejorar los resultados del threshold. Por lo que si ponemos los valores de 85 y 0 como los dos ultimos argumentos y además como se esta utilizando el inverso de los binarios la imagen se verá de la siguiente forma:
+![image](https://user-images.githubusercontent.com/102994536/207055437-1746e83f-afb3-4a63-89a5-f6b3b6ac4970.png)
+
+A pesar de que se ocupa los binarios de forma inversa entrega un resultado igual al que si no fueran inversos de la siguiente manera:
+![image](https://user-images.githubusercontent.com/102994536/207055844-18686d92-5aed-4b84-b0b4-9604ca80cec8.png)
+![image](https://user-images.githubusercontent.com/102994536/207055896-2a33017c-7b67-41ff-a2b8-b01504a63136.png)
+
+
+
 
 
 
