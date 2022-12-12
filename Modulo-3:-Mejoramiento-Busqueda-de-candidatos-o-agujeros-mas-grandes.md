@@ -7,8 +7,10 @@ Para un mayor análisis se correrá el código y se tendrá en estudio alguna al
 
 ***
  Para complementar lo anterior se ejecuta el código para la detección de la rotura en imágenes, debido a que el código de evluation.py obtiene la evaluación y medición de los agujeros, la búsqueda del candidato se realiza en cada detección, para ello se calcula la media y la desviación estándar para evaluar. Para probar una alternativa se realiza con la moda y la desviación estándar obteniendo lo siguiente:
-Imagen con identificación según el promedio: 
+Imagen con identificación según la moda: 
 ![deteccionModaImg](https://user-images.githubusercontent.com/102995723/207126515-01366e61-141e-456f-b289-2b0ef6eb3ad9.png)
 
-Imagen con identificación según la moda:
+Imagen con identificación según el promedio:
 ![deteccionNormal](https://user-images.githubusercontent.com/102995723/207126530-5ed3f086-1fd0-4b46-afe7-a5084b1d5ed8.png)
+
+Como se puede apreciar con la moda se toman mas puntos, en temas de eficiencia puede ser más ineficiente ya que comienza a buscar y recorrer todas las áreas, utilizando el código en el video se puede apreciar que continuamente va tomando puntos y logra identificar los agujeros en su mayoría.
