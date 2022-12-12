@@ -47,7 +47,8 @@ Las siguientes imágenes son los resultados del threshold gaussiano:
 
 ![image](https://user-images.githubusercontent.com/102995723/207090039-fb6bb391-6c3e-417d-9e41-4633f1485e1c.png)
 
-Las diferencia son...
+Se puede ver en el resultado, que al utilizar el threshold gaussiano la segmentación de los agujeros esta mejor realizada, ya que elimina mas ruido, pero el cambio es pequeño, por lo que la diferencia entre los dos se nota muy poco, pero se observa que existe una mejora. Por lo que se mostrarán más imágenes y videos para ver como se comporta el threshold gaussiano. A continuación las imágenes y videos:
+
 
 
 
