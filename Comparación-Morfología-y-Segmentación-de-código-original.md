@@ -54,7 +54,11 @@ Se puede ver en el resultado, que al utilizar el threshold gaussiano la segmenta
 
 En las dos imagenes de arriba se muestra un pantallazo de lo que serian los videos con treshold distintos, la primera imagen utiliza un "cv2.ADAPTIVE_THRESH_MEAN_C" y la segunda imagen representa "cv2.ADAPTIVE_THRESH_GAUSSIAN_C". Se puede observar que el metodo gaussiano cierra de mejor forma los agujeros de la malla, por lo que este se va a implementar en el código del método 5.
 
+También se prueban morfologías diferentes que tienen que ser aplicadas en el siguiente código:
 
+![image](https://user-images.githubusercontent.com/102994536/207139295-6187ef1d-9da9-41bd-83bf-332f21bbcfdf.png)
+
+Se tiene un kernel 1 y un kernel 2 en los cuales se prueba los elementos estructurantes MORPH_RECT, MORPH_CROSS y se prueban diferentes elementos morfológicos como MORPH_OPEN, MORPH_CLOSE, MORPH_GRADIENT. A continuación se muestran las imágenes y la comparación correspondiente: (imagenes en breve...)
 
 
 
