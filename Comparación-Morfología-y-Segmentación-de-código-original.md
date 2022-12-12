@@ -49,6 +49,13 @@ Las siguientes imágenes son los resultados del threshold gaussiano:
 
 Se puede ver en el resultado, que al utilizar el threshold gaussiano la segmentación de los agujeros esta mejor realizada, ya que elimina mas ruido, pero el cambio es pequeño, por lo que la diferencia entre los dos se nota muy poco, pero se observa que existe una mejora. Por lo que se mostrarán más imágenes y videos para ver como se comporta el threshold gaussiano. A continuación las imágenes y videos:
 
+![image](https://user-images.githubusercontent.com/102994536/207136775-555701b5-f942-4bd8-984d-93dfb8c60036.png)
+![image](https://user-images.githubusercontent.com/102994536/207136890-9f5c738f-ba93-4d24-b1e7-ad58f5ff5b6c.png)
+
+En las dos imagenes de arriba se muestra un pantallazo de lo que serian los videos con treshold distintos, la primera imagen utiliza un "cv2.ADAPTIVE_THRESH_MEAN_C" y la segunda imagen representa "cv2.ADAPTIVE_THRESH_GAUSSIAN_C". Se puede observar que el metodo gaussiano cierra de mejor forma los agujeros de la malla, por lo que este se va a implementar en el código del método 5.
+
+
+
 
 
 
