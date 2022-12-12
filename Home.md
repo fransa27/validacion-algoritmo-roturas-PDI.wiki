@@ -1,1 +1,2 @@
-Welcome to the validacion-algoritmo-roturas-PDI wiki!
+Wiki dedicada a informar sobre los análisis y mejoras a realizar para el proyecto de validación de algoritmo de roturas.
+Para ello se han creado nuevas paginas a modo de documentación que se pueden encontrar a un costado. 
