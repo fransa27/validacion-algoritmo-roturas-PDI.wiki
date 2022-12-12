@@ -1,5 +1,5 @@
 Se puede observar en el código entregado por Julio Labra cuales son los métodos utilizados para hacer una segmentación y operaciones morfológicas de cierre, por lo que en esta sección se hará una comparación entre los códigos realizados y el código de Julio y se harán pruebas en el caso que sea necesario.
-En primer lugar se puede observar en la imagen siguiente que se utilizó una segmentación con umbral adaptativo, esta permite considerar un grupo pequeño de pixeles vecinos al mismo tiempo, y con el umbral T especifico se aplica en esa area local y luego aplica la segmentación. Esta segmentación puede entregar algunas cosas tales como, obtener una mejor segementación uqe usar metodos globales de umbral como algunos básicos tales como, Otsu thresholding, otra ventaja es que evita el consumo de tiempo y evita proceos computacionalmente caros de entrenamientos dedicados a Mask R-CNN o U-net.
+En primer lugar se puede observar en la imagen siguiente que se utilizó una segmentación con umbral adaptativo, esta permite considerar un grupo pequeño de pixeles vecinos al mismo tiempo, y con el umbral T especifico se aplica en esa área local y luego aplica la segmentación. Esta segmentación puede entregar algunas cosas tales como, obtener una mejor segmentación que usar métodos globales de umbral como algunos básicos tales como, Otsu thresholding, otra ventaja es que evita el consumo de tiempo y evita procesos computacionalmente caros de entrenamientos dedicados a Mask R-CNN o U-net.
 ![image](https://user-images.githubusercontent.com/102994536/207047003-4a226a3b-68cd-44d7-a486-d095d64acae6.png)
 
 En el código original al utilizar ADAPTIVE_THRESH_MEAN_C y THRESH_BINARY, entregan los siguientes resultados:
@@ -13,4 +13,11 @@ Como se observa en la imagen de arriba, el threshold utilizado, tiene algunos pr
 
 
 Como se puede notar en la imagen de arriba, el threshold con el método OTSU no estaría siendo el método más adecuado, por lo que la detección de bordes se podría hacer más complicada.
+
+Ahora se prueba otro método de adaptiveThreshold, el cual utiliza cv2.ADAPTIVE_THRESH_MEAN y cv2.THRESH_BINARY_INV, el ADAPTIVE_THRESH_MEAN_C nos indica que se esta suando una media aritmetica del pixel vecino local para utilizar el threshold y cv2.THRESH_BINARY_INV indica que cada valor de pixel que se pase el threshold test va a tener una salida de 0 y sino tendrá un valor de 255. En la siguiente imagen podemos observar que este último método se queda atrás con respecto a los otros. En la imagen siguiente se observa el resultado:
+![image](https://user-images.githubusercontent.com/102994536/207054253-2b265ab4-35e9-46dd-9bdd-31e0e1fe89f6.png)
+
+Ahora si bien el último método no está haciendo el proceso de la manera que se quiere, pero hay dos parámetros dos importantes que son los dos últimos de la función, el quinto parametro es el tamaño del pixel vecino, por lo que si se le da un valor de 21 por ejemplo, significa que se evaluara la intensidad de la escala de grises de cada sub region de 21x21 en la imagen para obtener el threshold. El ultimo argumento es una constante la que ayuda a afinar/mejorar el umbral, por lo que habran momentos en los que el valor de la media no sería suficiente para discriminar entre el background y el foreground, por lo que añadiendo esta constante puede mejorar los resultados del threshold.
+
+
 
