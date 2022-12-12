@@ -23,6 +23,9 @@ Ahora si bien el último método no está haciendo el proceso de la manera que s
 
 ![image](https://user-images.githubusercontent.com/102994536/207055437-1746e83f-afb3-4a63-89a5-f6b3b6ac4970.png)
 
+![image](https://user-images.githubusercontent.com/102994536/207056884-8b3dd98c-d185-490d-88a6-e43b913e11a0.png)
+
+
 A pesar de que se ocupa los binarios de forma inversa entrega un resultado igual al que si no fueran inversos de la siguiente manera:
 
 ![image](https://user-images.githubusercontent.com/102994536/207055844-18686d92-5aed-4b84-b0b4-9604ca80cec8.png)
