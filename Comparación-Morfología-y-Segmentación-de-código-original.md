@@ -31,6 +31,24 @@ A pesar de que se ocupa los binarios de forma inversa entrega un resultado igual
 ![image](https://user-images.githubusercontent.com/102994536/207055844-18686d92-5aed-4b84-b0b4-9604ca80cec8.png)
 ![image](https://user-images.githubusercontent.com/102994536/207055896-2a33017c-7b67-41ff-a2b8-b01504a63136.png)
 
+A continuación se probará la versión gaussiana del threshold, para comparar con el proyecto original, para esto se hace cambio del threshold de la siguiente forma:
+
+![image](https://user-images.githubusercontent.com/102995723/207086812-f7319e6d-973d-4870-aadd-aaa05e1f9c63.png)
+
+Este código presenta los siguientes resultados:
+
+![image](https://user-images.githubusercontent.com/102995723/207087056-552cd991-9f39-4029-a39a-c9992a52c5b2.png)
+
+En la imagen de arriba se puede observar al lado derecho el modelo gaussiano y al lado izquierdo el threshold del proyecto original, se pueden observar diferencias pequeñas, pero se puede ver que la segmentación se hace de mejor manera en MEAN_C ya que en el método GAUSSIAN se puede notar que hay mas ruido o manchas detectadas en la malla, lo que puede entregar resultados no adecuados o requeridos. A continuación se mostrará los resultados finales MEAN_C.
+
+![image](https://user-images.githubusercontent.com/102995723/207089052-64addca2-9bbc-4dee-9eb6-3627d0272a38.png)
+
+Las siguientes imágenes son los resultados del threshold gaussiano:
+
+![image](https://user-images.githubusercontent.com/102995723/207090039-fb6bb391-6c3e-417d-9e41-4633f1485e1c.png)
+
+Las diferencia son...
+
 
 
 
