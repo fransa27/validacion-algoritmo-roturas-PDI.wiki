@@ -58,7 +58,11 @@ También se prueban morfologías diferentes que tienen que ser aplicadas en el s
 
 ![image](https://user-images.githubusercontent.com/102994536/207139295-6187ef1d-9da9-41bd-83bf-332f21bbcfdf.png)
 
-Se tiene un kernel 1 y un kernel 2 en los cuales se prueba los elementos estructurantes MORPH_RECT, MORPH_CROSS y se prueban diferentes elementos morfológicos como MORPH_OPEN, MORPH_CLOSE, MORPH_GRADIENT. A continuación se muestran las imágenes y la comparación correspondiente: (imagenes en breve...)
+Se tiene un kernel 1 y un kernel 2 en los cuales se prueba los elementos estructurantes MORPH_RECT, MORPH_CROSS y se prueban diferentes elementos morfológicos como MORPH_OPEN, MORPH_CLOSE, MORPH_GRADIENT. A continuación se muestran las imágenes y la comparación correspondiente: 
+
+![image](https://user-images.githubusercontent.com/102995723/207153845-8a642ee3-d873-4c87-86bc-be9f68a940a6.png)
+
+La imagen de arriba corresponde a una prueba del video 1 de la carpeta data, en esta se utilizan el elemento morfológico CROSS... (continuar en un rato mas) 
 
 
 
