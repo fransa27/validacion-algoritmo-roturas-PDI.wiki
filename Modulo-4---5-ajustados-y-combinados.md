@@ -278,4 +278,6 @@ Si
 ![img19](https://user-images.githubusercontent.com/67871398/206886118-72a6ce70-76e2-409e-8d84-fa2e82128929.jpg)
 
 
-Por lo tanto a la hora de detectar roturas en perores condiciones como es en el caso del video 3, la mejora del espacio temporal y detección de roturas combinados es considerablemente mejor que el algoritmo original sin mejorar
+# Por lo tanto a la hora de detectar roturas en peores condiciones como es en el caso del video 3, la mejora del criterio espacio-temporal y detección de roturas combinados es considerablemente mejor que el algoritmo original sin mejorar.
+
+# Aparte se pudo mejorar considerable la detección de roturas al combinar los 2 módulos, por que al comparar los casos de prueba del modulo 5 aislado, que en el video 3 solo obtuvo una tasa de aciertos del 40%, es mas, en el modulo 5 solo detecto 10 posibles casos y en el combinado 19. También aumento la cantidad de veces que se detectó una rotura efectiva, de 4 aciertos de 10, mejoró a 14 aciertos de 19.
