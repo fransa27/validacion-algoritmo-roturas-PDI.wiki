@@ -80,8 +80,22 @@ Original
 ELIPSE + CROSS
 ![image](https://user-images.githubusercontent.com/102994536/207197781-b164589f-1d8c-44ae-9175-0aea75e55393.png)
 
+Se puede notar muy poca diferencia pero se ve que al utilizar Elipse y cruz los agujeros tienden a cerrarse de manera mas adecuada.
+
+En el tercer ejemplo se utiliza MORPH_GRADIENT 
+
+![image](https://user-images.githubusercontent.com/102994536/207199216-17b4ba2f-8e65-4e6d-af76-61fa9495b96a.png)
+
+![image](https://user-images.githubusercontent.com/102994536/207199399-c496355d-db43-495b-a647-ed2f7aeb5092.png)
+
+En los dos ejemplos de arriba se utiliza la Morfología Gradiente, en la cual se puede observar que no segmenta de la mejor manera ya que todo se pinta un solo color en ciertas partes, por lo que en este caso seria mas conveniente utilizar el método de apertura u MORPH_OPEN, que segmenta de mejor manera, como se verá en la siguiente imagen:
 
 
+![image](https://user-images.githubusercontent.com/102994536/207199744-58a05ae7-110a-4fd3-accd-a9371a9d3dae.png)
+
+![image](https://user-images.githubusercontent.com/102994536/207199898-c5573d81-75e1-4f6f-95e1-a8fcbb73d5e1.png)
+
+![image](https://user-images.githubusercontent.com/102994536/207200004-e675b226-36f8-4bde-9b70-b5eb45290185.png)
 
 
 
