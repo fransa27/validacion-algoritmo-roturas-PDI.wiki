@@ -7,8 +7,10 @@
  - imutils
  - numpy
   
-2.Abrir línea de comando en la carpeta que contiene el archivo main.py y escribir el comando:  
- - $python3 main.py
+2.Abrir línea de comando en la carpeta que contiene el archivo interfaz.py y escribir el comando:  
+ - $python3 interfaz.py  
+![image](https://user-images.githubusercontent.com/115955135/207218342-c5cd2825-71ba-4d13-8eff-e9e73ae8c61f.png)
+
 
 
 # Manual de Usuario:
