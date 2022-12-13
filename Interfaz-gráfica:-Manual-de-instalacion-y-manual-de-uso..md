@@ -7,8 +7,8 @@
  - imutils
  - numpy
   
-2.Abrir línea de comando en la carpeta que contiene el archivo main.py y escribir el comando: 
- $python3 main.py
+2.Abrir línea de comando en la carpeta que contiene el archivo main.py y escribir el comando:  
+ $ python3 main.py
 
 
 # Manual de Usuario:
