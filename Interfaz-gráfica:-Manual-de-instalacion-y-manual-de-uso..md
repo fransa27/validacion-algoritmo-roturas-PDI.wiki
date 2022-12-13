@@ -7,5 +7,15 @@ Manual de instalación:
  -imutils
  -numpy
   
-2.Abrir linea  
-Manual de uso:
+2.Abrir línea de comando en la carpeta que contiene 
+
+
+# Manual de Usuario:
+
+En la interfaz de usuario nos encontramos con un menú principal que posee un mensaje de bienvenida y tres botones, los cuales son:
+
+- Nuevo video: Esta sección esta hecha para cargar el video a analizar y agregar un nombre para posteriormente revisarlo. Después de cargar el video aparece una barra de carga junto con la información: Procesando..., una vez terminado se visualiza un LISTO!. El botón "Volver" sirve para volver al menú principal.
+
+- Cargar video: Aquí se encuentra un listado con los videos ya procesados, después de oprimir el botón "Reproducir" se reproduce el video con los agujeros que encuentre. Además, se encuentra un botón "Pause/Play" para detener el video cuando se requiera. El botón "Volver" sirve para volver al menú principal.
+
+-Salir: Con este botón se puede salir de la aplicación.
