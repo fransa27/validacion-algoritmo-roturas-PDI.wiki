@@ -62,7 +62,26 @@ Se tiene un kernel 1 y un kernel 2 en los cuales se prueba los elementos estruct
 
 ![image](https://user-images.githubusercontent.com/102995723/207153845-8a642ee3-d873-4c87-86bc-be9f68a940a6.png)
 
-La imagen de arriba corresponde a una prueba del video 1 de la carpeta data, en esta se utilizan el elemento morfológico CROSS... (continuar en un rato mas) 
+La imagen de arriba corresponde a una prueba del video 1 de la carpeta data, en esta se utilizan el elemento morfológico CROSS para el kernel 1 y kernel 2, a continuación se mostrará la imagen original y la imagen con la morfología CROSS:
+
+Original
+![image](https://user-images.githubusercontent.com/102994536/207196999-42df4abc-2dc5-41ef-a07f-cf01d04676d3.png)
+
+CROSS
+![image](https://user-images.githubusercontent.com/102994536/207197023-ba7ca670-39d7-47c5-bfa8-71ac9e4369dc.png)
+
+Se puede observar que no hay gran diferencia al cambiar la morfología a CROSS, donde el original contiene la morfología MORPH_RECT para el kernel 1 y MORPH_CROSS para el kernel 2.
+
+En el segundo ejemplo se utiliza ELIPSE + CROSS para kernel 1 y kernel 2 respectivamente: 
+
+Original
+![image](https://user-images.githubusercontent.com/102994536/207196999-42df4abc-2dc5-41ef-a07f-cf01d04676d3.png)
+
+ELIPSE + CROSS
+![image](https://user-images.githubusercontent.com/102994536/207197781-b164589f-1d8c-44ae-9175-0aea75e55393.png)
+
+
+
 
 
 
