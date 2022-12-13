@@ -1,4 +1,4 @@
-Manual de instalación:  
+#Manual de instalación:  
 
 1.Debe tener instalado Python 3 con las siguientes bibliotecas:  
  -opencv
