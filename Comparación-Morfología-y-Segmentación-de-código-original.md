@@ -97,6 +97,8 @@ En los dos ejemplos de arriba se utiliza la Morfología Gradiente, en la cual se
 
 ![image](https://user-images.githubusercontent.com/102994536/207200004-e675b226-36f8-4bde-9b70-b5eb45290185.png)
 
+Al hacer la comparación del código original junto a las nuevas características se obtiene la siguiente conclusión. 
+Se puede observar en las tres imágenes de arriba donde se utiliza los elementos estructurante de RECT y CROSS, junto con la morfología MORPH_OPEN y el adaptative treshold gaussian que da los mejores resultados en términos de segmentación, por lo que ayuda a obtener de mejor manera las roturas al mejorar la morfología en el módulo 5, el código de este módulo 5 se encuentra en la rama "Modulo 5", donde se utilizan los archivos llamados "dmg_vid" y dmg_im.
 
 
 
