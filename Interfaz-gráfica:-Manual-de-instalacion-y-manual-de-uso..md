@@ -1,11 +1,11 @@
-#Manual de instalación:  
+# Manual de instalación:  
 
 1.Debe tener instalado Python 3 con las siguientes bibliotecas:  
- -opencv
- -tkinter
- -PIL
- -imutils
- -numpy
+ - opencv
+ - tkinter
+ - PIL
+ - imutils
+ - numpy
   
 2.Abrir línea de comando en la carpeta que contiene el archivo main.py y escribir el comando: 
  $python3 main.py
